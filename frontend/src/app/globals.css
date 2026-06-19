@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-bg text-white font-sans antialiased; }
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { @apply bg-bg; }
+  ::-webkit-scrollbar-thumb { @apply bg-accent rounded; }
+  ::selection { @apply bg-accent/30 text-white; }
+}
+
+@layer components {
+  .card { @apply bg-card border border-border rounded-xl p-5; }
+  .btn-primary { @apply bg-accent hover:bg-accent-hover text-white font-semibold px-4 py-2 rounded-lg transition-colors text-sm; }
+  .btn-ghost { @apply border border-border hover:border-accent text-muted hover:text-white px-4 py-2 rounded-lg transition-colors text-sm; }
+  .btn-danger { @apply bg-danger/10 hover:bg-danger/20 text-danger border border-danger/20 px-4 py-2 rounded-lg transition-colors text-sm; }
+  .badge { @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium font-mono border; }
+  .input { @apply w-full bg-bg border border-border rounded-lg px-3 py-2.5 text-sm text-white placeholder:text-muted/50 focus:outline-none focus:border-accent transition-colors; }
+  .label { @apply block text-xs text-muted mb-1.5 font-mono; }
+}
